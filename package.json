@@ -1,0 +1,13 @@
+{
+  "name": "hello-devops",
+  "version": "1.0.0",
+  "description": "Hello world DevOps demo app (Node.js + Docker + Dev Container)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo \"This simple Node.js app does not require compilation. Run 'npm install' to install dependencies.\""
+  },
+  "author": "dallara81",
+  "license": "MIT"
+}
